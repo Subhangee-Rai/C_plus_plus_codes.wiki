@@ -58,6 +58,7 @@ Example: auto result = 42;
 - boolean data types : true(1), false(0)
 
 ![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/2393300e-aae9-43bc-8264-7bf607815a1e)
+
 (differs in different architectures , this is for 64 bits)
 
 
