@@ -30,5 +30,36 @@
 ![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/f2815065-9bef-4fb9-9e3f-f75d35f65f22)
 
 
+## C++ control structures 
+1. Sequence structure ( normal flow of program )
+2. Selection structure ( entry & exit based on condition )
+3. Loop structure ( entry & exit based on condition , loop based on a condition )
+
+![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/bcecd94a-a893-408f-b454-b8a752999efa)
+
+## Flow charts
+### 1. if-else
+
+![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/1369ddda-7afd-4dc5-abe5-bf6e995ff5f0)
+
+### 2. for loop
+
+![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/5f659ea7-c3be-47a6-83da-cd7586420f8a)
 
 
+### 3. while loop
+
+![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/f886e395-7c61-4206-a59e-364834587cb6)
+
+
+### 4. do-while loop
+
+![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/a3217bc7-1037-4fc6-8b6f-807e8fe736c7)
+
+
+### 5. switch case 
+
+![image](https://github.com/Subhangee-Rai/C-_codes/assets/105161854/0bcfb6c5-8f10-45bb-97c6-507103f1e706)
+
+
+-
